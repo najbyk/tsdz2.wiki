@@ -34,3 +34,8 @@ Apply thermal grease to the gearbox flange
 Apply thermal grease to the motor flange
 
 ![](https://i.imgur.com/XNvzapJ.jpg)
+
+## Step 6
+Put the electric motor in its place. Connect the cables.
+
+![](https://i.imgur.com/JfkvjZ0.jpg)
