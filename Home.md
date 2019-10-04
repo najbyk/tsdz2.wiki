@@ -1,4 +1,4 @@
-# ### ## # TSDZ2 motor overheating solution
+# TSDZ2 motor overheating solution
 
 This guide is about improving the cooling of the TSDZ2 engine. It will allow you to use more continuous power. It will reduce the risk of demagnetizing or even burning the engine, but it will not prevent it. Installation of the temperature sensor is highly recommended.
 
