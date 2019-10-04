@@ -21,7 +21,7 @@ Disassemble the motor. The flanges must be removed separately from the stator. A
 ![](https://i.imgur.com/LfnuODo.jpg)
 
 ## Step 3
-Stick the Thermopad 20x130x2 strips to the gear housing in the place where the electric motor is. The gap between the motor and the housing is 1.5 mm thick. 2 mm thick strips are enough. Remember to leave gaps between the strips, because when pressed they widen.
+Stick the Thermopad strips to the gear housing in the place where the electric motor is. The gap between the motor and the housing is 1.5 mm thick. 2 mm thick strips are enough. Remember to leave gaps between the strips, because when pressed they widen.
 
 ![](https://i.imgur.com/dbNsHZt.jpg)
 
