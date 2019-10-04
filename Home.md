@@ -24,3 +24,13 @@ Disassemble the engine. The motor flanges must be removed separately from the st
 Stick the Thermopad 20x130x2 strips to the gear housing in the place where the electric motor is. The gap between the motor and the housing is 1.5 mm thick. 2 mm thick strips are enough. Remember to leave gaps between the strips, because when pressed they widen.
 
 ![](https://i.imgur.com/dbNsHZt.jpg)
+
+## Step 4
+Apply thermal grease to the gearbox flange
+
+![](https://i.imgur.com/247zRyk.jpg)
+
+## Step 5
+Apply thermal grease to the motor flange
+
+![](https://i.imgur.com/XNvzapJ.jpg)
