@@ -39,3 +39,9 @@ Apply thermal grease to the motor flange
 Put the electric motor in its place. Connect the cables.
 
 ![](https://i.imgur.com/JfkvjZ0.jpg)
+
+
+
+
+
+![](https://i.imgur.com/lQmaHPD.jpg)
