@@ -43,7 +43,7 @@ Put the electric motor in its place. Connect the cables.
 
 ## Step 7
 
-Stick 3mm thick Thermopad strips to the outer motor flange and controller housing. Install the outer cover.
+Stick 3 mm thick Thermopad strips to the outer motor flange and controller housing. Put the outer cover in its place.
 
 ![](https://i.imgur.com/lQmaHPD.jpg)
 
