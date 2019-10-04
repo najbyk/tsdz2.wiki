@@ -14,3 +14,6 @@ Remove the electric motor. Secure the recess in which the blue rack and motor sh
 In this step, you can check the condition of the blue gear and bearings. Grease them with grease.
 
 ![](https://i.imgur.com/E3eCoeS.jpg)
+
+
+![](https://i.imgur.com/LfnuODo.jpg)
