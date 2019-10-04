@@ -40,8 +40,15 @@ Put the electric motor in its place. Connect the cables.
 
 ![](https://i.imgur.com/JfkvjZ0.jpg)
 
+## Step 7
 
+Stick 3mm thick Thermopad strips to the outer motor flange and controller housing. Install the outer cover.
 
+![](https://i.imgur.com/lQmaHPD.jpg)
 
+## Step 8 (optional)
+
+Cut the outer plastic cover under the sprocket. In this way you will open an unused chamber. This chamber works perfectly as a heat sink. Cover the gap between the plastic cover and the gear housing with black silicone. You can use black spray paint to paint the inside of the chamber.
+You can skip this step if you want to keep the factory appearance, but then you will get less continuous power.
 
 ![](https://i.imgur.com/lQmaHPD.jpg)
