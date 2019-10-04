@@ -17,7 +17,7 @@ In this step, you can check the condition of the blue gear and bearings, grease 
 ![](https://i.imgur.com/E3eCoeS.jpg)
 
 ## Step 2
-Disassemble the motor. The flanges must be removed separately from the stator. A small bearing puller can be used. Apply thermal paste to the flange seats in which the stator is mounted. Assemble the electric motor.
+Disassemble the motor. The flanges must be removed separately from the stator. A small bearing puller can be used. Apply thermal paste to the flange seats in which the stator is mounted. Assemble the electric motor together.
 
 ![](https://i.imgur.com/LfnuODo.jpg)
 
